@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English B2 Flashcards</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>English B2 Flashcards</h1>
+        <p>Тренажер слов уровня B2 с активным повторением</p>
+      </header>
+
+      <section class="stats" aria-label="Статистика">
+        <div class="stat-item">
+          <span class="stat-label">Показано</span>
+          <span id="shown" class="stat-value">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Выучено</span>
+          <span id="learned" class="stat-value">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Учу</span>
+          <span id="active" class="stat-value">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Всего</span>
+          <span id="total" class="stat-value">0</span>
+        </div>
+      </section>
+
+      <section class="card-area">
+        <button id="card" class="flip-card" type="button" aria-live="polite">
+          <span class="flip-card-inner">
+            <span class="card-face card-front">
+              <span class="card-subtitle">English</span>
+              <span id="frontWord" class="card-word">—</span>
+            </span>
+            <span class="card-face card-back">
+              <span class="card-subtitle">Русский</span>
+              <span id="backWord" class="card-word">—</span>
+            </span>
+          </span>
+        </button>
+
+        <div class="actions">
+          <button type="button" id="learnedBtn" class="btn primary">Выучил и убрать</button>
+          <button type="button" id="keepBtn" class="btn secondary">Учить дальше</button>
+        </div>
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="./words.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
